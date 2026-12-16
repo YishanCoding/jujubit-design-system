@@ -308,7 +308,7 @@
    "edits": [
     {
      "key": "type#1",
-     "source": "徐莹睿 · 2026-10-22：标题和正文统一使用 SF Pro Display 的系统字体栈。Apple 设备显示系统 SF Pro；其他平台使用系统回退。Apple 许可不允许在网页嵌入 SF Pro，因此不托管字体文件。"
+     "source": "徐莹睿品牌资源库：标题和正文统一使用 Instrument Sans（400/600/700），中文回退 PingFang SC。字体文件在 <code>assets/fonts/</code>（SIL OFL 1.1），由 <code>tokens.css</code> 的 @font-face 加载；字号阶梯沿用 2026-10-22 规范。"
     },
     {
      "key": "type#2",
@@ -318,7 +318,7 @@
   },
   {
    "id": "type.fonts",
-   "title": "SF Pro Display",
+   "title": "Instrument Sans",
    "file": "playground.src.html",
    "line": 471,
    "edits": []

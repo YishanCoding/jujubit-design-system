@@ -32,7 +32,7 @@
 | 阴影 | `--jjb-dash-el1` / `-el2` / `-el3` | `0 1px 3px rgba(0,0,0,.08),0 1px 2px rgba(0,0,0,.06)` / `0 4px 12px rgba(0,0,0,.08),0 1px 3px rgba(0,0,0,.06)` / `0 8px 24px rgba(0,0,0,.10),0 2px 6px rgba(0,0,0,.07)` |
 | 动效 | `--jjb-dash-t` | `180ms cubic-bezier(.4,0,.2,1)` |
 | 浮层底 | `--jjb-dash-tip-bg` | rgba(17,24,39,.95) |
-| 字体 | `--jjb-dash-font` | 'Inter','SF Pro Display','Helvetica Neue',sans-serif（Google Fonts Inter 300–700） |
+| 字体 | `--jjb-dash-font` | `var(--jjb-font-body)`：Instrument Sans + PingFang SC（2026-12-01 看板与品牌统一，不再用 Inter） |
 
 **渠道色（语义固定，跨看板不得换色）**：
 

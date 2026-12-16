@@ -148,8 +148,8 @@
   .jjb-nav__create { margin-left: 8px; }
 }
 
-/* ---------- 区块标题 [F]：居中 SF Pro H1，右侧 View All ---------- */
-.jjb-section-head { position: relative; text-align: center; margin-bottom: 40px; padding-inline: var(--jjb-space-10); } /* 两侧留出 View All 位置，SF Pro 比 Bebas 宽 */
+/* ---------- 区块标题 [F]：居中 H1，右侧 View All ---------- */
+.jjb-section-head { position: relative; text-align: center; margin-bottom: 40px; padding-inline: var(--jjb-space-10); } /* 两侧留出 View All 位置 */
 .jjb-section-head__title { margin: 0; font: var(--jjb-weight-h1) var(--jjb-type-section)/var(--jjb-lh-type-normal) var(--jjb-font-display);
   letter-spacing: normal; text-transform: uppercase; overflow-wrap: anywhere; }
 .jjb-section-head__more { position: absolute; right: 0; top: 50%; transform: translateY(-50%);
@@ -296,7 +296,7 @@
 .jjb-field__msg { font-size: var(--jjb-type-foot); color: var(--jjb-text-tertiary); }
 .jjb-field.is-error .jjb-field__msg { color: var(--jjb-error); }
 
-/* ---------- FAQ [新版]：左分类 + 右问答，SF Pro 问题，+/- 图标 ---------- */
+/* ---------- FAQ [新版]：左分类 + 右问答，+/- 图标 ---------- */
 .jjb-faq { display: grid; grid-template-columns: 300px 1fr; gap: 65px; }
 .jjb-faq__cats { display: grid; gap: 20px; align-content: start; margin: 0; padding: 0; list-style: none; }
 .jjb-faq__cats button { display: flex; align-items: center; gap: 12px; padding: 0 0 0 12px; border: 0; background: none;
