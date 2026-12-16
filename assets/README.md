@@ -9,10 +9,11 @@
 
 | 文件 | 用途 | 来源 |
 |---|---|---|
+| `InstrumentSans-Regular.woff2` / `-SemiBold` / `-Bold` | 品牌字体，标题与正文，`tokens.css` 的 @font-face 加载 | 徐莹睿品牌资源库；文件取自 Google Fonts，SIL OFL 1.1（`InstrumentSans-OFL.txt`） |
 | `BebasNeue-Regular.ttf` | 已停用，历史；原用于标题、导航、tab | 设计素材归档 |
 | `Outfit-VariableFont_wght.ttf` | 已停用，历史；原用于正文、按钮、App | 设计素材归档 |
 
-`tokens.css` 已改用 SF Pro 系统字体栈。Apple 许可不允许在网页嵌入 SF Pro；不托管或下载 SF Pro 文件。以上 TTF 仅作历史归档，不再通过 CSS 加载。
+`tokens.css` 用 Instrument Sans（2026-11-02 起取代 10-22 的 SF Pro 版）。Apple 许可不允许在网页嵌入 SF Pro，不托管 SF Pro 文件。Bebas Neue、Outfit 两个 TTF 仅作历史归档，不再通过 CSS 加载。
 
 ## Logo `logo/`
 

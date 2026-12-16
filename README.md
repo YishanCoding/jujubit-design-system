@@ -19,7 +19,7 @@ JuJuBit 独立站和 App 的设计规范：token、组件、素材，以及给 A
 | `install.sh` | 一键安装脚本 |
 | `worker/` | playverseai.com/design 的 Cloudflare Worker（只有仓库所有者部署） |
 
-字体规范采用徐莹睿 2026-10-22 的 SF Pro 系统字体栈：Apple 设备用已安装的 SF Pro，其他平台回退系统字体。仓库不托管或嵌入 SF Pro 字体文件。
+字体规范以徐莹睿品牌资源库为准：Instrument Sans 400/600/700，中文回退 PingFang SC（2026-11-02 起取代 10-22 的 SF Pro 版）。字体文件在 `assets/fonts/InstrumentSans-*.woff2`（SIL OFL 1.1），`tokens.css` 用 @font-face 加载；字号阶梯沿用 10-22 规范。
 
 ## 怎么改
 
